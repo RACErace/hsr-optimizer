@@ -1,5 +1,7 @@
 # About
 
+[简体中文用户指南（Simplified Chinese guides, unofficial translation）](docs/guides/zh-CN/README.md)
+
 Tools for optimizing your Honkai Star Rail builds, including the Character Optimizer and Relic Scorer.
 
 ### Optimizer https://fribbels.github.io/hsr-optimizer/
